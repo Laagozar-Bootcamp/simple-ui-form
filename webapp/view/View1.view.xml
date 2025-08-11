@@ -1,0 +1,37 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="com.ui5.trng.samplea.controller.View1">
+    <Page id="page" title="{i18n>title}">
+    <content>
+    <sap.ui.layout.form:SimpleForm xmlns:sap.ui.layout.form="sap.ui.layout.form" xmlns:sap.ui.core="sap.ui.core" editable="true" id="form0" width="100%">
+        <sap.ui.layout.form:content>
+            <sap.ui.core:Title id="title0"/>
+            <Label text="Name" id="name"/>
+            <Input width="75%" id="name_in"/>
+
+            <Label text="Street/No" id="street_no"/>
+            <Input width="100%" id="street_in"/><Input width="50%" id="no_in"/>
+
+            <Label text="ZIP Code/City" id="zipcode_city"/>
+            <Input width="100%" id="zipcode_in"/>
+            <Input width="50%" id="city_in"/>
+
+            <Label text="Country" id="country"/>
+            <Select xmlns="sap.m" id="country_sel" forceSelection="false" width="75%">
+                <items>
+                    <core:Item xmlns:core="sap.ui.core" key="country-1" text="England" id="country1"/>
+                    <core:Item xmlns:core="sap.ui.core" key="country-2" text="Germany" id="country2"/>
+                    <core:Item xmlns:core="sap.ui.core" key="country-3" text="USA" id="country3"/>
+                    <core:Item xmlns:core="sap.ui.core" key="country-4" text="Philippines" id="country4"/>
+                </items>
+            </Select></sap.ui.layout.form:content>
+    </sap.ui.layout.form:SimpleForm>
+
+    <HBox width="100%" id="hbox0" direction="RowReverse">
+        <items>
+            <Button text="Clear" id="clear" type="Reject" press="onClearButton"/>
+            <Button text="Save" id="save" type="Accept" press="onSaveButton"/>
+        </items>
+    </HBox>
+
+    </content>
+    </Page>
+</mvc:View>
